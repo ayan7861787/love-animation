@@ -1,0 +1,70 @@
+
+.mainContainer{
+    background-color: beige;
+
+    height: 1000px;
+    width: 100%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.video{
+    height: 300px;
+    width: 300px;
+    background-color:violet;
+
+    position: relative;
+    bottom: 300px;
+
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius:50% ;
+
+    background-image: url(./img/dudu-bubu-bubu-ontop-dudu-head.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.content{
+    position: relative;
+    right: 288px;
+    bottom: 80px;
+}
+
+.button{
+    position: relative;
+    bottom: 50px;
+    right: 510px;
+    
+}
+
+#b1{
+    position: relative;
+    right: 10px;
+     height: 30px;
+    width: 60px;
+}
+
+
+#b2{
+    position: relative;
+    left: 10px;
+     height: 30px;
+    width: 60px;
+}
+
+
+#b2:hover{
+    position: relative;
+    top: 3000px;
+    right: 100px;
+    bottom: 300px;
+    transition-timing-function: 1;
+}
